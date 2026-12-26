@@ -99,7 +99,7 @@ Ill build some app like this one but using a framework not just to improve my ab
 ## Final considerations
 
 If you want to give me some feedback, tip, or just talk to me, feel free to contact me through any of my social medias.
-- Website - [ALBINPRAVEEN](https://albinpraveen.eu.org/)
+- Website - [ALBINPRAVEEN](https://albinpraveen.com)
 
 
 <br>
