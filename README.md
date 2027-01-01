@@ -83,7 +83,7 @@ themeButton.addEventListener("click" , (e) => {
 
 ### Continued development
 
-Ill build some app like this one but using a framework not just to improve my abillities but also see how feels the same project (or similar) in a lib like React
+Ill build some app like this one but using a framework not just to improve my abilities but also see how feels the same project (or similar) in a lib like React
 
 
 ### Useful resources
